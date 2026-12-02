@@ -295,5 +295,33 @@
   ],
   "status": "done",
   "src": "web"
+ },
+ {
+  "id": "wmx6hnib9auz",
+  "name": "Hi'shoscarves - Hijab Kerudung Segi Empat",
+  "price": "Rp20.000",
+  "points": [
+   "Finishing rapi,",
+   "Bahan halus,",
+   "Motif bervariasi,",
+   "Bahan adem,",
+   "Ringan dan aman"
+  ],
+  "link": "https://s.shopee.co.id/40iYn50Qb1",
+  "narasi": "",
+  "theme": "studio3d",
+  "gid": null,
+  "photos": [
+   "AgACAgUAAxkDAAOraxBqEO2gfVoNJSSlhPnlFaO4PrgAAuoWaxt_kIBULB8n5Ppv46YBAAMCAAN4AAM9BA",
+   "AgACAgUAAxkDAAOsaxBqEsknex5uC6WfV9k_9OkvsXoAAusWaxt_kIBUSGpaBNZTQ_IBAAMCAAN4AAM9BA",
+   "AgACAgUAAxkDAAOuaxBqKarporTkZHluDaxbqoiZelsAAuwWaxt_kIBU3LDhkVDM3OYBAAMCAAN4AAM9BA",
+   "AgACAgUAAxkDAAOvaxBqLVwxSbfUhnmr_jJXSlYnzQIAAu0Waxt_kIBUFPA27TS9T30BAAMCAAN4AAM9BA",
+   "AgACAgUAAxkDAAOwaxBqLgmyEXGuIVXkarddLAoU3sYAAu4Waxt_kIBU24FJPoxsRjEBAAMCAAN4AAM9BA",
+   "AgACAgUAAxkDAAOxaxBqLwzkaaU98eSQa6ToYwaFCwgAAu8Waxt_kIBUc733kKtc-jMBAAMCAAN4AAM9BA",
+   "AgACAgUAAxkDAAOyaxBqMFE8CsxjjrQPX76oXx1q9tsAAvAWaxt_kIBUnOfH7s_GoegBAAMCAAN4AAM9BA",
+   "AgACAgUAAxkDAAOzaxBqMl0nsbGXC5aHtQ2j8AR4jvoAAvEWaxt_kIBU4_x_rwmuc5ABAAMCAAN4AAM9BA"
+  ],
+  "status": "new",
+  "src": "web"
  }
 ]
